@@ -5,8 +5,8 @@ For this example, we'll have **Half-Life 2: Deathmatch (HL2DM)** be the target g
 
 In Garry's Mod, enter `nav_generate` and let the game do its thing. After the mesh is generated, feel free to edit the mesh to your liking.
 
-## 2. Insert the .NAV file into the target game's maps folder.
+## 2. Insert the .NAV file into the target game server's maps folder.
 This is the best place to place it, as the maps folder is the first folder that the plugin searches for .NAV files in. In HL2DM's case, it'll be the *only* folder.
 
-## 3. Start the map in HL2DM.
+## 3. Start the map in the target game server.
 Having the navmesh test plugin enabled, enter `sm_navmesh_show 1` in console. If everything goes right, you should be greeted with something like this.
