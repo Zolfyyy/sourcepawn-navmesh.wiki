@@ -3,6 +3,13 @@ A **non-native game** is a game that doesn't *natively* support the NavMesh syst
 ## 1. Create/Edit the .NAV file.
 For this example, we'll have **Half-Life 2: Deathmatch (HL2DM)** be the target game we want to use the mesh in. Because HL2DM doesn't have the NavMesh system, we have to create the .NAV file via another game that does. **Garry's Mod** is a nice candidate as it doesn't add any custom data. 
 
+:warning: **WARNING:** Do not create the .NAV file in games where game-specific data is appended. This will cause the plugin to incorrectly read your .NAV file in your target game. This list includes, but not limited to:
+- Counter-Strike: Global Offensive
+- Counter-Strike: Source
+- Team Fortress 2
+- Left 4 Dead
+- Left 4 Dead 2 
+
 In Garry's Mod, enter `nav_generate` and let the game do its thing. After the mesh is generated, feel free to edit the mesh to your liking.
 
 ![20200726221453_1](https://user-images.githubusercontent.com/4492504/88508495-cc1fce00-cf93-11ea-8a9b-8ddabf48e4fd.jpg)
